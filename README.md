@@ -1,4 +1,4 @@
-# Projeto de Ciência de Dados — Previsão de Demanda de Táxis por Hora
+# Previsão de Demanda de Táxis por Hora
 
 ## 1. Visão Geral
 
